@@ -1,8 +1,8 @@
-# Nocturne — relógio Android
-Widget nativo 4×2, digital 24h, data no idioma do aparelho, atmosfera escura e alternância de brilho a cada 6,5 s (fade de 2,2 s). Sem permissões, internet, anúncios ou serviço persistente. O TextClock usa o relógio do dispositivo. ViewFlipper é hospedado pelo launcher, que pode pausar ou limitar animações. Não toca música.
+# Nocturne 1.1 — relógio Android
+Widget nativo 4×2, relógio 24h, data por extenso, fundo sem contorno e translúcido, olhos e estrelas com pulsação lenta. Ajuste opacidade, brilho e animação no aplicativo; as preferências são locais e valem para todos os widgets. Sem anúncios, internet, permissões ou serviço persistente. O launcher controla a animação e pode pausá-la. Não toca música.
 
-## Compilar
-JDK 17, SDK Android 35, Gradle 8.9, Python 3 com Pillow e fontes DejaVu. Execute `gradle :app:assembleDebug :app:lintDebug`. APK em `app/build/outputs/apk/debug/app-debug.apk`. O workflow GitHub Actions gera os recursos gráficos, faz build e lint e disponibiliza um artefato APK.
+## Build
+JDK 17, SDK 35, Gradle 8.9, Python 3, Pillow e fontes DejaVu. `gradle :app:assembleDebug :app:lintDebug`. O GitHub Actions compila, verifica a assinatura e disponibiliza Nocturne-1.1.apk no artefato Nocturne-APK.
 
 ## Instalar
-Instale o APK compilado; abra Nocturne e toque em Adicionar à tela inicial ou use o menu Widgets do HyperOS. A compatibilidade no aparelho real ainda não foi testada.
+Instale o APK e abra Nocturne, ou use o seletor Widgets. Builds debug de ambientes diferentes podem usar certificados diferentes; se o Android rejeitar a atualização, desinstale a versão antiga e adicione o widget novamente. Para atualizações permanentes, configure uma chave de assinatura privada estável fora do repositório público. Não publique chaves privadas no GitHub.
