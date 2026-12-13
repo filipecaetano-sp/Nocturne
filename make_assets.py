@@ -37,3 +37,8 @@ d.text((45,256),'DOMINGO, 13 DE DEZEMBRO',font=ImageFont.truetype(font,25),fill=
 d.line((45,304,325,304),fill='#526F76',width=2)
 d.text((45,323),'N O C T U R N E',font=ImageFont.truetype(font,17),fill='#91A8AB')
 mask=Image.new('L',(W,H)); ImageDraw.Draw(mask).rounded_rectangle((0,0,W-1,H-1),radius=54,fill=255); base.putalpha(mask); base.save(D/'preview.png',optimize=True)
+
+# Preserve aspect ratio when artwork is placed in a dedicated widget area.
+for name in ('dim','bright'):
+    with Image.open(D/f'atmosphere_{name}.png') as source:
+        source.crop((460,0,900,420)).save(D/f'eyes_{name}.png',optimize=True)

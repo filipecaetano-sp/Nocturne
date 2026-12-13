@@ -1,0 +1,4 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+ android:minWidth="250dp" android:minHeight="48dp" android:minResizeWidth="96dp" android:minResizeHeight="44dp"
+ android:targetCellWidth="4" android:targetCellHeight="1" android:updatePeriodMillis="0" android:initialLayout="@layout/clock_compact"
+ android:previewLayout="@layout/clock_compact" android:resizeMode="horizontal|vertical" android:widgetCategory="home_screen" />

@@ -1,4 +1,10 @@
 <resources>
  <string name="date_format">"EEEE, dd 'de' MMMM"</string>
  <string name="wordmark">NOCTURNE</string>
+ <string name="date_short">EEE, dd MMM</string>
+ <string name="widget_standard">Nocturne — clássico</string>
+ <string name="widget_mini">Nocturne — compacto</string>
+ <string name="widget_wide">Nocturne — faixa</string>
+ <string name="widget_square">Nocturne — quadrado</string>
+ <string name="widget_large">Nocturne — grande</string>
 </resources>
