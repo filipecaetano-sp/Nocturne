@@ -1,0 +1,5 @@
+.gradle/
+**/build/
+local.properties
+app/src/main/res/drawable/atmosphere_*.png
+app/src/main/res/drawable/preview.png

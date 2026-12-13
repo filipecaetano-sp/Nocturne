@@ -1,0 +1,11 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@drawable/panel" android:clipToOutline="true">
+    <ViewFlipper android:id="@+id/atmosphere" android:layout_width="match_parent" android:layout_height="match_parent" android:autoStart="true" android:flipInterval="6500" android:inAnimation="@anim/fade_in" android:outAnimation="@anim/fade_out" android:importantForAccessibility="noHideDescendants">
+        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/atmosphere_dim" android:scaleType="fitXY" android:contentDescription="@null"/>
+        <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/atmosphere_bright" android:scaleType="fitXY" android:contentDescription="@null"/>
+    </ViewFlipper>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center_vertical" android:paddingStart="19dp" android:paddingEnd="12dp" android:paddingTop="8dp" android:paddingBottom="8dp">
+        <TextClock android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="HH:mm" android:format24Hour="HH:mm" android:textColor="#E3E7E6" android:textSize="48sp" android:fontFamily="sans-serif-light" android:includeFontPadding="false" android:maxLines="1" android:shadowColor="#503B747C" android:shadowRadius="8"/>
+        <TextClock android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="EEE, dd MMM" android:format24Hour="EEE, dd MMM" android:textColor="#A1B4B8" android:textSize="13sp" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:maxLines="1" android:layout_marginTop="5dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="N O C T U R N E" android:textColor="#809A9E" android:textSize="8sp" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:layout_marginTop="7dp"/>
+    </LinearLayout>
+</FrameLayout>
