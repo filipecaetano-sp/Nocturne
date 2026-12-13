@@ -68,7 +68,7 @@ public final class MainActivity extends Activity {
         content=new LinearLayout(this);content.setOrientation(LinearLayout.VERTICAL);content.setGravity(Gravity.CENTER_VERTICAL);content.setPadding(dp(24),dp(48),dp(24),dp(48));
         scroll.addView(content);setContentView(scroll);
         content.addView(text("N O C T U R N E   /   1.1",12,"#A0C3C6"));
-        TextView heading=text("O silêncio da noite",29,"#E3E7E6");heading.setTypeface(Typeface.create("sans-serif-light",0));content.addView(heading);
+        TextView heading=text("O silêncio da noite",29,"#E3E7E6");heading.setTypeface(Typeface.create("sans-serif-light",Typeface.NORMAL));content.addView(heading);
         preview=new FrameLayout(this);preview.setBackgroundColor(Color.parseColor("#0D1A1F"));LinearLayout.LayoutParams pp=new LinearLayout.LayoutParams(-1,dp(148));pp.setMargins(0,dp(24),0,dp(24));content.addView(preview,pp);preview.post(this::refreshPreview);
         slider("Opacidade do fundo","background",ClockWidget.BACKGROUND);
         slider("Brilho dos olhos e estrelas","glow",ClockWidget.GLOW);
